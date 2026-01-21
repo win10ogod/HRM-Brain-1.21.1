@@ -43,4 +43,4 @@ Artifacts:
 Issues and PRs are welcome. Keep API changes backward compatible when possible.
 
 ## License
-Set your preferred license before publishing. The repo currently uses `mod_license` from `gradle.properties`.
+Apache-2.0 license
